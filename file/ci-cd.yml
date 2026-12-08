@@ -117,7 +117,7 @@ jobs:
             sleep 10
             curl -f http://localhost/health || exit 1
 
-            echo "✅ Deployment successful!"
+            echo "✅ Deployment successful*"
 
       - name: Notify deployment status
         if: always()
