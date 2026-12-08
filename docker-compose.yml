@@ -2,7 +2,7 @@ version: "3.9"
 
 services:
   app:
-    image: ${DOCKER_HUB_USERNAME}/flask-cicd-app:lates
+    image: ${DOCKER_HUB_USERNAME}/flask-cicd-app:latest
     container_name: flask_app
     restart: unless-stopped
     ports:
